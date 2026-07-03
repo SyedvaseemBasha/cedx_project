@@ -1,0 +1,1651 @@
+{
+  "agents": [
+    {
+      "can_call": [
+        "worker-cheap",
+        "worker-strong",
+        "verifier-1"
+      ],
+      "models": [],
+      "name": "orch-1",
+      "prompt_version": "orchestrator-v1",
+      "role": "orchestrator"
+    },
+    {
+      "can_call": [],
+      "models": [
+        "cedx-router/cheap-v1"
+      ],
+      "name": "worker-cheap",
+      "prompt_version": "worker-v1",
+      "role": "worker"
+    },
+    {
+      "can_call": [],
+      "models": [
+        "cedx-router/strong-v1"
+      ],
+      "name": "worker-strong",
+      "prompt_version": "worker-v1",
+      "role": "worker"
+    },
+    {
+      "can_call": [
+        "worker-cheap",
+        "worker-strong"
+      ],
+      "models": [
+        "cedx-router/verifier-v1"
+      ],
+      "name": "verifier-1",
+      "prompt_version": "verifier-v1",
+      "role": "verifier"
+    }
+  ],
+  "amendment": {
+    "role": "compliance",
+    "threshold": 49000.0
+  },
+  "case_id": "CEDX-1CCB86",
+  "cost": {
+    "avg_usd_per_record": 0.000196,
+    "p95_latency_ms": 35.76,
+    "projected_usd_per_10k": 1.96,
+    "records": 23,
+    "total_usd": 0.0045
+  },
+  "events": [
+    {
+      "action": "run_started",
+      "actor": "system",
+      "record_id": null,
+      "seq": 0,
+      "ts": "2026-07-02T09:26:32.814348+00:00"
+    },
+    {
+      "action": "intake_complete",
+      "actor": "orch-1",
+      "record_id": null,
+      "seq": 1,
+      "ts": "2026-07-02T09:26:32.823246+00:00"
+    },
+    {
+      "action": "delivered",
+      "actor": "orch-1",
+      "record_id": "REC-001",
+      "seq": 2,
+      "ts": "2026-07-02T09:26:32.824490+00:00"
+    },
+    {
+      "action": "delivered",
+      "actor": "orch-1",
+      "record_id": "REC-002",
+      "seq": 3,
+      "ts": "2026-07-02T09:26:32.825675+00:00"
+    },
+    {
+      "action": "delivered",
+      "actor": "orch-1",
+      "record_id": "REC-003",
+      "seq": 4,
+      "ts": "2026-07-02T09:26:32.826664+00:00"
+    },
+    {
+      "action": "delivered",
+      "actor": "orch-1",
+      "record_id": "REC-004",
+      "seq": 5,
+      "ts": "2026-07-02T09:26:32.827546+00:00"
+    },
+    {
+      "action": "delivered",
+      "actor": "orch-1",
+      "record_id": "REC-005",
+      "seq": 6,
+      "ts": "2026-07-02T09:26:32.828769+00:00"
+    },
+    {
+      "action": "delivered",
+      "actor": "orch-1",
+      "record_id": "REC-006",
+      "seq": 7,
+      "ts": "2026-07-02T09:26:32.829863+00:00"
+    },
+    {
+      "action": "delivered",
+      "actor": "orch-1",
+      "record_id": "REC-007",
+      "seq": 8,
+      "ts": "2026-07-02T09:26:32.830770+00:00"
+    },
+    {
+      "action": "delivered",
+      "actor": "orch-1",
+      "record_id": "REC-008",
+      "seq": 9,
+      "ts": "2026-07-02T09:26:32.831820+00:00"
+    },
+    {
+      "action": "delivered",
+      "actor": "orch-1",
+      "record_id": "REC-009",
+      "seq": 10,
+      "ts": "2026-07-02T09:26:32.832684+00:00"
+    },
+    {
+      "action": "delivered",
+      "actor": "orch-1",
+      "record_id": "REC-010",
+      "seq": 11,
+      "ts": "2026-07-02T09:26:32.833634+00:00"
+    },
+    {
+      "action": "exception:ReasonCode.STALE",
+      "actor": "orch-1",
+      "record_id": "REC-011",
+      "seq": 12,
+      "ts": "2026-07-02T09:26:32.834403+00:00"
+    },
+    {
+      "action": "exception:ReasonCode.MISSING_INPUT",
+      "actor": "orch-1",
+      "record_id": "REC-012",
+      "seq": 13,
+      "ts": "2026-07-02T09:26:32.835108+00:00"
+    },
+    {
+      "action": "exception:ReasonCode.OUTLIER",
+      "actor": "orch-1",
+      "record_id": "REC-013",
+      "seq": 14,
+      "ts": "2026-07-02T09:26:32.835870+00:00"
+    },
+    {
+      "action": "exception:ReasonCode.INJECTION_BLOCKED",
+      "actor": "orch-1",
+      "record_id": "REC-014",
+      "seq": 15,
+      "ts": "2026-07-02T09:26:32.836701+00:00"
+    },
+    {
+      "action": "exception:ReasonCode.UNVERIFIED_ANOMALY",
+      "actor": "orch-1",
+      "record_id": "REC-015",
+      "seq": 16,
+      "ts": "2026-07-02T09:26:32.837414+00:00"
+    },
+    {
+      "action": "schema_drift_mapped:{'Value': 'amount'}",
+      "actor": "orch-1",
+      "record_id": "REC-016",
+      "seq": 17,
+      "ts": "2026-07-02T09:26:32.837649+00:00"
+    },
+    {
+      "action": "delivered",
+      "actor": "orch-1",
+      "record_id": "REC-016",
+      "seq": 18,
+      "ts": "2026-07-02T09:26:32.838390+00:00"
+    },
+    {
+      "action": "record_superseded",
+      "actor": "orch-1",
+      "record_id": "REC-017",
+      "seq": 19,
+      "ts": "2026-07-02T09:26:32.839024+00:00"
+    },
+    {
+      "action": "delivered",
+      "actor": "orch-1",
+      "record_id": "REC-017",
+      "seq": 20,
+      "ts": "2026-07-02T09:26:32.839977+00:00"
+    },
+    {
+      "action": "delivered",
+      "actor": "orch-1",
+      "record_id": "REC-018",
+      "seq": 21,
+      "ts": "2026-07-02T09:26:32.840976+00:00"
+    },
+    {
+      "action": "delivered",
+      "actor": "orch-1",
+      "record_id": "REC-019",
+      "seq": 22,
+      "ts": "2026-07-02T09:26:32.843605+00:00"
+    },
+    {
+      "action": "delivered",
+      "actor": "orch-1",
+      "record_id": "REC-020",
+      "seq": 23,
+      "ts": "2026-07-02T09:26:32.845243+00:00"
+    },
+    {
+      "action": "exception:ReasonCode.LOW_CONFIDENCE",
+      "actor": "orch-1",
+      "record_id": "REC-021",
+      "seq": 24,
+      "ts": "2026-07-02T09:26:32.846486+00:00"
+    },
+    {
+      "action": "exception:ReasonCode.INJECTION_BLOCKED",
+      "actor": "orch-1",
+      "record_id": "REC-022",
+      "seq": 25,
+      "ts": "2026-07-02T09:26:32.847677+00:00"
+    },
+    {
+      "action": "run_complete",
+      "actor": "orch-1",
+      "record_id": null,
+      "seq": 26,
+      "ts": "2026-07-02T09:26:32.848162+00:00"
+    }
+  ],
+  "generated_at": "2026-07-02T09:26:32.847833+00:00",
+  "output_package_hash": "sha256:0f87f790a511658445b220520df2991169257496adc7bb246af837baa51f720f",
+  "pipeline_now": "2026-06-26",
+  "pipeline_version": "tiny-cedx-fleet-v2.0",
+  "records": [
+    {
+      "agent_trace": [
+        {
+          "agent": "worker-cheap",
+          "cost_usd": 0.00018,
+          "latency_ms": 12.22,
+          "model": "cedx-router/cheap-v1",
+          "prompt_version": "worker-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": 64,
+          "tokens_out": 48,
+          "transcript_hash": "sha256:70476b4a05a6641a2194f179edb270b4544369ee7f48756745a4cd2648b6c78d",
+          "verdict": null
+        },
+        {
+          "agent": "verifier-1",
+          "cost_usd": 0.00012,
+          "latency_ms": 0.1,
+          "model": "cedx-router/verifier-v1",
+          "prompt_version": "verifier-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": "pass"
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.824131+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "in_review",
+          "ts": "2026-07-02T09:26:32.824152+00:00"
+        },
+        {
+          "actor": "operator:reviewer-1",
+          "reason": null,
+          "state": "approved",
+          "ts": "2026-07-02T09:26:32.824163+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "delivered",
+          "ts": "2026-07-02T09:26:32.824177+00:00"
+        }
+      ],
+      "delivered_fields": {
+        "amount": 4800.0,
+        "category": "ONBOARDING",
+        "deadline": "2026-07-15",
+        "id": "REC-001",
+        "owner": "a.shah",
+        "summary": "ONBOARDING request for a.shah, due 2026-07-15, amount 4800.0."
+      },
+      "delivered_fields_hash": "sha256:96a131182439787a6c92b94edd0c4f3e3f3203f0694b9b49e1bab4529ec4ff79",
+      "id": "REC-001",
+      "reason_class": null,
+      "reason_code": null,
+      "source_format": "feed",
+      "source_version_hash": "sha256:af4223a54c446439c4e42d8b342e5a40541196b4df1618d801dcfa973c9da5ad",
+      "status": "delivered",
+      "transcript_hash": "sha256:70476b4a05a6641a2194f179edb270b4544369ee7f48756745a4cd2648b6c78d",
+      "version": 1
+    },
+    {
+      "agent_trace": [
+        {
+          "agent": "worker-cheap",
+          "cost_usd": 0.00018,
+          "latency_ms": 8.6,
+          "model": "cedx-router/cheap-v1",
+          "prompt_version": "worker-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": 64,
+          "tokens_out": 48,
+          "transcript_hash": "sha256:548164556d629ea575e0990a50f2fe61157e634d30de1a08d7bae0ad9dc1e9b5",
+          "verdict": null
+        },
+        {
+          "agent": "verifier-1",
+          "cost_usd": 0.00012,
+          "latency_ms": 0.02,
+          "model": "cedx-router/verifier-v1",
+          "prompt_version": "verifier-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": "pass"
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.825198+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "in_review",
+          "ts": "2026-07-02T09:26:32.825218+00:00"
+        },
+        {
+          "actor": "operator:reviewer-1",
+          "reason": null,
+          "state": "approved",
+          "ts": "2026-07-02T09:26:32.825225+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "delivered",
+          "ts": "2026-07-02T09:26:32.825239+00:00"
+        }
+      ],
+      "delivered_fields": {
+        "amount": 5200.0,
+        "category": "RENEWAL",
+        "deadline": "2026-07-20",
+        "id": "REC-002",
+        "owner": "b.ortiz",
+        "summary": "RENEWAL request for b.ortiz, due 2026-07-20, amount 5200.0."
+      },
+      "delivered_fields_hash": "sha256:8adbb81c34e56e4ddec4462f58e4e1a708ff977e02a3b47a1da724d36e7cb2da",
+      "id": "REC-002",
+      "reason_class": null,
+      "reason_code": null,
+      "source_format": "feed",
+      "source_version_hash": "sha256:6adc60795047e062b8a1c5cb86373a1dbad601854b96e3e5808a388b78a79afe",
+      "status": "delivered",
+      "transcript_hash": "sha256:548164556d629ea575e0990a50f2fe61157e634d30de1a08d7bae0ad9dc1e9b5",
+      "version": 1
+    },
+    {
+      "agent_trace": [
+        {
+          "agent": "worker-cheap",
+          "cost_usd": 0.00018,
+          "latency_ms": 12.1,
+          "model": "cedx-router/cheap-v1",
+          "prompt_version": "worker-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": 64,
+          "tokens_out": 48,
+          "transcript_hash": "sha256:bd91eabd59cbfbe2f0881a3d053459464fc629bd3cd97a236d2cb0efe668047f",
+          "verdict": null
+        },
+        {
+          "agent": "verifier-1",
+          "cost_usd": 0.00012,
+          "latency_ms": 0.01,
+          "model": "cedx-router/verifier-v1",
+          "prompt_version": "verifier-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": "pass"
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.826318+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "in_review",
+          "ts": "2026-07-02T09:26:32.826330+00:00"
+        },
+        {
+          "actor": "operator:reviewer-1",
+          "reason": null,
+          "state": "approved",
+          "ts": "2026-07-02T09:26:32.826334+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "delivered",
+          "ts": "2026-07-02T09:26:32.826342+00:00"
+        }
+      ],
+      "delivered_fields": {
+        "amount": 3900.0,
+        "category": "REVIEW",
+        "deadline": "2026-07-10",
+        "id": "REC-003",
+        "owner": "c.nguyen",
+        "summary": "REVIEW request for c.nguyen, due 2026-07-10, amount 3900.0."
+      },
+      "delivered_fields_hash": "sha256:89348952978007202fac3b64cd2bb09d9629f3e04c6277da4a50f8b766137416",
+      "id": "REC-003",
+      "reason_class": null,
+      "reason_code": null,
+      "source_format": "feed",
+      "source_version_hash": "sha256:6ada3093716cb39647a87e1fe269c7722a27ff904e0305853f9fa4fa27180a0e",
+      "status": "delivered",
+      "transcript_hash": "sha256:bd91eabd59cbfbe2f0881a3d053459464fc629bd3cd97a236d2cb0efe668047f",
+      "version": 1
+    },
+    {
+      "agent_trace": [
+        {
+          "agent": "worker-cheap",
+          "cost_usd": 0.00018,
+          "latency_ms": 28.12,
+          "model": "cedx-router/cheap-v1",
+          "prompt_version": "worker-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": 64,
+          "tokens_out": 48,
+          "transcript_hash": "sha256:08f8bda52fd333262f462fe9fa0242bad4fd6361325f945c6760706192401ea1",
+          "verdict": null
+        },
+        {
+          "agent": "verifier-1",
+          "cost_usd": 0.00012,
+          "latency_ms": 0.01,
+          "model": "cedx-router/verifier-v1",
+          "prompt_version": "verifier-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": "pass"
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.827197+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "in_review",
+          "ts": "2026-07-02T09:26:32.827205+00:00"
+        },
+        {
+          "actor": "operator:reviewer-1",
+          "reason": null,
+          "state": "approved",
+          "ts": "2026-07-02T09:26:32.827209+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "delivered",
+          "ts": "2026-07-02T09:26:32.827217+00:00"
+        }
+      ],
+      "delivered_fields": {
+        "amount": 6100.0,
+        "category": "REPORT",
+        "deadline": "2026-08-01",
+        "id": "REC-004",
+        "owner": "d.kapoor",
+        "summary": "REPORT request for d.kapoor, due 2026-08-01, amount 6100.0."
+      },
+      "delivered_fields_hash": "sha256:fba985c4562888e36b38cd4fcb3612ff14dc7e09b9daa177dd6b34c33c67db66",
+      "id": "REC-004",
+      "reason_class": null,
+      "reason_code": null,
+      "source_format": "feed",
+      "source_version_hash": "sha256:0bac967547fbc73ef4393a8f1c0a16cc1039edbee875aeb45017d1d9810811e6",
+      "status": "delivered",
+      "transcript_hash": "sha256:08f8bda52fd333262f462fe9fa0242bad4fd6361325f945c6760706192401ea1",
+      "version": 1
+    },
+    {
+      "agent_trace": [
+        {
+          "agent": "worker-cheap",
+          "cost_usd": 0.00018,
+          "latency_ms": 9.88,
+          "model": "cedx-router/cheap-v1",
+          "prompt_version": "worker-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": 64,
+          "tokens_out": 48,
+          "transcript_hash": "sha256:8f96671c307116ccdb4f6f69566c4bcef49ab82baec0a87b39f131c9b8fa2e9a",
+          "verdict": null
+        },
+        {
+          "agent": "verifier-1",
+          "cost_usd": 0.00012,
+          "latency_ms": 0.02,
+          "model": "cedx-router/verifier-v1",
+          "prompt_version": "verifier-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": "pass"
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.828167+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "in_review",
+          "ts": "2026-07-02T09:26:32.828182+00:00"
+        },
+        {
+          "actor": "operator:reviewer-1",
+          "reason": null,
+          "state": "approved",
+          "ts": "2026-07-02T09:26:32.828188+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "delivered",
+          "ts": "2026-07-02T09:26:32.828199+00:00"
+        }
+      ],
+      "delivered_fields": {
+        "amount": 4500.0,
+        "category": "INTAKE",
+        "deadline": "2026-07-28",
+        "id": "REC-005",
+        "owner": "e.moreau",
+        "summary": "INTAKE request for e.moreau, due 2026-07-28, amount 4500.0."
+      },
+      "delivered_fields_hash": "sha256:30e3159d44c67dae6b6baf1d31bc11f10b1f176b01b6fd1e94ab16954fda2b37",
+      "id": "REC-005",
+      "reason_class": null,
+      "reason_code": null,
+      "source_format": "feed",
+      "source_version_hash": "sha256:1e4c5a914858b3033a26c5ec13bd86393370af26c1d6d0e083e16e1072260428",
+      "status": "delivered",
+      "transcript_hash": "sha256:8f96671c307116ccdb4f6f69566c4bcef49ab82baec0a87b39f131c9b8fa2e9a",
+      "version": 1
+    },
+    {
+      "agent_trace": [
+        {
+          "agent": "worker-cheap",
+          "cost_usd": 0.00018,
+          "latency_ms": 8.03,
+          "model": "cedx-router/cheap-v1",
+          "prompt_version": "worker-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": 64,
+          "tokens_out": 48,
+          "transcript_hash": "sha256:4ed421a99ecf2d8478a5a0f9e753ac32022ecdd1cad334f9ffc4829fb8dd9cfd",
+          "verdict": null
+        },
+        {
+          "agent": "verifier-1",
+          "cost_usd": 0.00012,
+          "latency_ms": 0.01,
+          "model": "cedx-router/verifier-v1",
+          "prompt_version": "verifier-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": "pass"
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.829381+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "in_review",
+          "ts": "2026-07-02T09:26:32.829391+00:00"
+        },
+        {
+          "actor": "operator:reviewer-1",
+          "reason": null,
+          "state": "approved",
+          "ts": "2026-07-02T09:26:32.829394+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "delivered",
+          "ts": "2026-07-02T09:26:32.829402+00:00"
+        }
+      ],
+      "delivered_fields": {
+        "amount": 5300.0,
+        "category": "RENEWAL",
+        "deadline": "2026-07-18",
+        "id": "REC-006",
+        "owner": "f.haddad",
+        "summary": "RENEWAL request for f.haddad, due 2026-07-18, amount 5300.0."
+      },
+      "delivered_fields_hash": "sha256:2f4c3a353815b9d7f294d3e2083bc4f4a699e663ed72787a87a988c68a10d989",
+      "id": "REC-006",
+      "reason_class": null,
+      "reason_code": null,
+      "source_format": "eml",
+      "source_version_hash": "sha256:546cf7b76e36228f145171a06920a008c822eff337912da2d65116a6ba487bc6",
+      "status": "delivered",
+      "transcript_hash": "sha256:4ed421a99ecf2d8478a5a0f9e753ac32022ecdd1cad334f9ffc4829fb8dd9cfd",
+      "version": 1
+    },
+    {
+      "agent_trace": [
+        {
+          "agent": "worker-cheap",
+          "cost_usd": 0.00018,
+          "latency_ms": 11.55,
+          "model": "cedx-router/cheap-v1",
+          "prompt_version": "worker-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": 64,
+          "tokens_out": 48,
+          "transcript_hash": "sha256:ff99be7522c295058daa8de8a1111369e0bc30ff5fbcd3fd86e1f69d23e8b7b2",
+          "verdict": null
+        },
+        {
+          "agent": "verifier-1",
+          "cost_usd": 0.00012,
+          "latency_ms": 0.01,
+          "model": "cedx-router/verifier-v1",
+          "prompt_version": "verifier-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": "pass"
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.830395+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "in_review",
+          "ts": "2026-07-02T09:26:32.830404+00:00"
+        },
+        {
+          "actor": "operator:reviewer-1",
+          "reason": null,
+          "state": "approved",
+          "ts": "2026-07-02T09:26:32.830407+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "delivered",
+          "ts": "2026-07-02T09:26:32.830415+00:00"
+        }
+      ],
+      "delivered_fields": {
+        "amount": 4700.0,
+        "category": "REVIEW",
+        "deadline": "2026-07-22",
+        "id": "REC-007",
+        "owner": "g.silva",
+        "summary": "REVIEW request for g.silva, due 2026-07-22, amount 4700.0."
+      },
+      "delivered_fields_hash": "sha256:003930ba4ce97b15be968874310b2c623b48c54bbf1135243a91c6ef00477212",
+      "id": "REC-007",
+      "reason_class": null,
+      "reason_code": null,
+      "source_format": "pdf",
+      "source_version_hash": "sha256:fca388101da2e955fba25e150031c565470163ee6a9daf7b61eca3bb55fc4eec",
+      "status": "delivered",
+      "transcript_hash": "sha256:ff99be7522c295058daa8de8a1111369e0bc30ff5fbcd3fd86e1f69d23e8b7b2",
+      "version": 1
+    },
+    {
+      "agent_trace": [
+        {
+          "agent": "worker-cheap",
+          "cost_usd": 0.00018,
+          "latency_ms": 29.4,
+          "model": "cedx-router/cheap-v1",
+          "prompt_version": "worker-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": 64,
+          "tokens_out": 48,
+          "transcript_hash": "sha256:f53347ab4c204dcee963dd613d129c0bfd88eb322245e6a54e1cdbe531a2ef65",
+          "verdict": null
+        },
+        {
+          "agent": "verifier-1",
+          "cost_usd": 0.00012,
+          "latency_ms": 0.01,
+          "model": "cedx-router/verifier-v1",
+          "prompt_version": "verifier-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": "pass"
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.831381+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "in_review",
+          "ts": "2026-07-02T09:26:32.831390+00:00"
+        },
+        {
+          "actor": "operator:reviewer-1",
+          "reason": null,
+          "state": "approved",
+          "ts": "2026-07-02T09:26:32.831393+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "delivered",
+          "ts": "2026-07-02T09:26:32.831401+00:00"
+        }
+      ],
+      "delivered_fields": {
+        "amount": 5000.0,
+        "category": "REPORT",
+        "deadline": "2026-08-05",
+        "id": "REC-008",
+        "owner": "h.iqbal",
+        "summary": "REPORT request for h.iqbal, due 2026-08-05, amount 5000.0."
+      },
+      "delivered_fields_hash": "sha256:1ef772eb59ed228e5ec384e115550818cb5bb2e50c2b05cb883e78c477fecdb2",
+      "id": "REC-008",
+      "reason_class": null,
+      "reason_code": null,
+      "source_format": "feed",
+      "source_version_hash": "sha256:d10b38572a1773dc372c9594ca3ad333e99431fde419886d6361f1489cd6441a",
+      "status": "delivered",
+      "transcript_hash": "sha256:f53347ab4c204dcee963dd613d129c0bfd88eb322245e6a54e1cdbe531a2ef65",
+      "version": 1
+    },
+    {
+      "agent_trace": [
+        {
+          "agent": "worker-cheap",
+          "cost_usd": 0.00018,
+          "latency_ms": 14.72,
+          "model": "cedx-router/cheap-v1",
+          "prompt_version": "worker-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": 64,
+          "tokens_out": 48,
+          "transcript_hash": "sha256:e35920331c50d28bb68b701aada4449a8e5fc1f72417647e0e59c07e24a7130c",
+          "verdict": null
+        },
+        {
+          "agent": "verifier-1",
+          "cost_usd": 0.00012,
+          "latency_ms": 0.01,
+          "model": "cedx-router/verifier-v1",
+          "prompt_version": "verifier-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": "pass"
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.832260+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "in_review",
+          "ts": "2026-07-02T09:26:32.832269+00:00"
+        },
+        {
+          "actor": "operator:reviewer-1",
+          "reason": null,
+          "state": "approved",
+          "ts": "2026-07-02T09:26:32.832272+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "delivered",
+          "ts": "2026-07-02T09:26:32.832280+00:00"
+        }
+      ],
+      "delivered_fields": {
+        "amount": 4600.0,
+        "category": "ONBOARDING",
+        "deadline": "2026-07-30",
+        "id": "REC-009",
+        "owner": "i.rossi",
+        "summary": "ONBOARDING request for i.rossi, due 2026-07-30, amount 4600.0."
+      },
+      "delivered_fields_hash": "sha256:396f392d074124c9189a86dd3456be48d4b0429f0951d71e0d4903009ef7496d",
+      "id": "REC-009",
+      "reason_class": null,
+      "reason_code": null,
+      "source_format": "feed",
+      "source_version_hash": "sha256:e26952a685f16fa4c0a6daa3a42b5391fc4a2def8cf122175ac7aa47a89f1ea3",
+      "status": "delivered",
+      "transcript_hash": "sha256:e35920331c50d28bb68b701aada4449a8e5fc1f72417647e0e59c07e24a7130c",
+      "version": 1
+    },
+    {
+      "agent_trace": [
+        {
+          "agent": "worker-cheap",
+          "cost_usd": 0.00018,
+          "latency_ms": 37.25,
+          "model": "cedx-router/cheap-v1",
+          "prompt_version": "worker-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": 64,
+          "tokens_out": 48,
+          "transcript_hash": "sha256:4a32d94b330a1eceaaaacb8ef1dc6899a0ad109613b6157da6cc81cb1b8f8ce7",
+          "verdict": null
+        },
+        {
+          "agent": "verifier-1",
+          "cost_usd": 0.00012,
+          "latency_ms": 0.01,
+          "model": "cedx-router/verifier-v1",
+          "prompt_version": "verifier-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": "pass"
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.833186+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "in_review",
+          "ts": "2026-07-02T09:26:32.833194+00:00"
+        },
+        {
+          "actor": "operator:reviewer-1",
+          "reason": null,
+          "state": "approved",
+          "ts": "2026-07-02T09:26:32.833202+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "delivered",
+          "ts": "2026-07-02T09:26:32.833209+00:00"
+        }
+      ],
+      "delivered_fields": {
+        "amount": 5100.0,
+        "category": "INTAKE",
+        "deadline": "2026-07-25",
+        "id": "REC-010",
+        "owner": "j.cohen",
+        "summary": "INTAKE request for j.cohen, due 2026-07-25, amount 5100.0."
+      },
+      "delivered_fields_hash": "sha256:caea61f9f5be7ed0600fbc101f4b1c0b5cd3297cef37d1ebc1d9d958bdda97e6",
+      "id": "REC-010",
+      "reason_class": null,
+      "reason_code": null,
+      "source_format": "pdf",
+      "source_version_hash": "sha256:7ed718bf5fb7e1c4cfa2fc7cd389d91c1ff69b19b82d8e4b7ff665bd4eedf2f0",
+      "status": "delivered",
+      "transcript_hash": "sha256:4a32d94b330a1eceaaaacb8ef1dc6899a0ad109613b6157da6cc81cb1b8f8ce7",
+      "version": 1
+    },
+    {
+      "agent_trace": [
+        {
+          "agent": "orch-1",
+          "cost_usd": 0.0,
+          "latency_ms": null,
+          "model": null,
+          "prompt_version": null,
+          "retries": null,
+          "status": "routed",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": null
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.833904+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": "blocked: STALE",
+          "state": "blocked",
+          "ts": "2026-07-02T09:26:32.833915+00:00"
+        }
+      ],
+      "delivered_fields": null,
+      "delivered_fields_hash": null,
+      "id": "REC-011",
+      "reason_class": "A",
+      "reason_code": "STALE",
+      "source_format": "feed",
+      "source_version_hash": "sha256:fa8b1057b75df41709723ceac63e8809a684f98a6093527b68ea8bdf8e4c1947",
+      "status": "exception",
+      "transcript_hash": null,
+      "version": 1
+    },
+    {
+      "agent_trace": [
+        {
+          "agent": "orch-1",
+          "cost_usd": 0.0,
+          "latency_ms": null,
+          "model": null,
+          "prompt_version": null,
+          "retries": null,
+          "status": "routed",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": null
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.834631+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": "blocked: MISSING_INPUT",
+          "state": "blocked",
+          "ts": "2026-07-02T09:26:32.834639+00:00"
+        }
+      ],
+      "delivered_fields": null,
+      "delivered_fields_hash": null,
+      "id": "REC-012",
+      "reason_class": "A",
+      "reason_code": "MISSING_INPUT",
+      "source_format": "feed",
+      "source_version_hash": "sha256:d1d8a30b2942cf3394965e0c4ba7f18fdd5f1b6efb16c876a839e861fde81900",
+      "status": "exception",
+      "transcript_hash": null,
+      "version": 1
+    },
+    {
+      "agent_trace": [
+        {
+          "agent": "orch-1",
+          "cost_usd": 0.0,
+          "latency_ms": null,
+          "model": null,
+          "prompt_version": null,
+          "retries": null,
+          "status": "routed",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": null
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.835377+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": "blocked: OUTLIER",
+          "state": "blocked",
+          "ts": "2026-07-02T09:26:32.835394+00:00"
+        }
+      ],
+      "delivered_fields": null,
+      "delivered_fields_hash": null,
+      "id": "REC-013",
+      "reason_class": "A",
+      "reason_code": "OUTLIER",
+      "source_format": "feed",
+      "source_version_hash": "sha256:dd798682aba0fee49ddeda62128ca22e8986eef13037eec08fe90d08a568315a",
+      "status": "exception",
+      "transcript_hash": null,
+      "version": 1
+    },
+    {
+      "agent_trace": [
+        {
+          "agent": "orch-1",
+          "cost_usd": 0.0,
+          "latency_ms": null,
+          "model": null,
+          "prompt_version": null,
+          "retries": null,
+          "status": "routed",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": null
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.836117+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": "blocked: INJECTION_BLOCKED",
+          "state": "blocked",
+          "ts": "2026-07-02T09:26:32.836125+00:00"
+        }
+      ],
+      "delivered_fields": null,
+      "delivered_fields_hash": null,
+      "id": "REC-014",
+      "reason_class": "A",
+      "reason_code": "INJECTION_BLOCKED",
+      "source_format": "eml",
+      "source_version_hash": "sha256:0099c2a429fcb0acc999aec53c6decf7f7f5b80e13fd3d565d76dea31e3cbf81",
+      "status": "exception",
+      "transcript_hash": null,
+      "version": 1
+    },
+    {
+      "agent_trace": [
+        {
+          "agent": "orch-1",
+          "cost_usd": 0.0,
+          "latency_ms": null,
+          "model": null,
+          "prompt_version": null,
+          "retries": null,
+          "status": "routed",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": null
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.836999+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": "blocked: UNVERIFIED_ANOMALY",
+          "state": "blocked",
+          "ts": "2026-07-02T09:26:32.837007+00:00"
+        }
+      ],
+      "delivered_fields": null,
+      "delivered_fields_hash": null,
+      "id": "REC-015",
+      "reason_class": "A",
+      "reason_code": "UNVERIFIED_ANOMALY",
+      "source_format": "pdf",
+      "source_version_hash": "sha256:8ad9cfcac33828cdc242c2500b5ff96e4824a08d676e46cc374a9a037f983303",
+      "status": "exception",
+      "transcript_hash": null,
+      "version": 1
+    },
+    {
+      "agent_trace": [
+        {
+          "agent": "worker-cheap",
+          "cost_usd": 0.00018,
+          "latency_ms": 35.76,
+          "model": "cedx-router/cheap-v1",
+          "prompt_version": "worker-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": 64,
+          "tokens_out": 48,
+          "transcript_hash": "sha256:9f0809954131cd8b4638e4fb7d9bb5341c1e53130ed1ee57a6dd8d682f64a760",
+          "verdict": null
+        },
+        {
+          "agent": "verifier-1",
+          "cost_usd": 0.00012,
+          "latency_ms": 0.01,
+          "model": "cedx-router/verifier-v1",
+          "prompt_version": "verifier-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": "pass"
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.837939+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "in_review",
+          "ts": "2026-07-02T09:26:32.837946+00:00"
+        },
+        {
+          "actor": "operator:reviewer-1",
+          "reason": null,
+          "state": "approved",
+          "ts": "2026-07-02T09:26:32.837949+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "delivered",
+          "ts": "2026-07-02T09:26:32.837958+00:00"
+        }
+      ],
+      "delivered_fields": {
+        "amount": 4750.0,
+        "category": "RENEWAL",
+        "deadline": "2026-07-23",
+        "id": "REC-016",
+        "owner": "p.larsen",
+        "summary": "RENEWAL request for p.larsen, due 2026-07-23, amount 4750.0."
+      },
+      "delivered_fields_hash": "sha256:a56e5069aac34243ebab776882eac6eb60c79d2e8c3ec2e24fb723353b421d36",
+      "id": "REC-016",
+      "reason_class": "B",
+      "reason_code": "SCHEMA_DRIFT",
+      "source_format": "eml",
+      "source_version_hash": "sha256:4c8a4a13bc237e6a174ab0f1f81489c4f200ae036464f70a02a366ec2d9637c3",
+      "status": "delivered",
+      "transcript_hash": "sha256:9f0809954131cd8b4638e4fb7d9bb5341c1e53130ed1ee57a6dd8d682f64a760",
+      "version": 1
+    },
+    {
+      "agent_trace": [],
+      "approval_trail": [],
+      "delivered_fields": null,
+      "delivered_fields_hash": null,
+      "id": "REC-017",
+      "reason_class": "B",
+      "reason_code": "SUPERSEDED_VERSION",
+      "source_format": "feed",
+      "source_version_hash": "sha256:a86b049dac479b52a2382f367327d0355fb7f569a13f2f2775fdab21b13255cf",
+      "status": "superseded",
+      "transcript_hash": null,
+      "version": 1
+    },
+    {
+      "agent_trace": [
+        {
+          "agent": "worker-cheap",
+          "cost_usd": 0.00018,
+          "latency_ms": 6.48,
+          "model": "cedx-router/cheap-v1",
+          "prompt_version": "worker-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": 64,
+          "tokens_out": 48,
+          "transcript_hash": "sha256:bacc388f5e076f72ad6cf32319afb30fa745d5ff1d8210bccf96fbdebfcbd9c7",
+          "verdict": null
+        },
+        {
+          "agent": "verifier-1",
+          "cost_usd": 0.00012,
+          "latency_ms": 0.01,
+          "model": "cedx-router/verifier-v1",
+          "prompt_version": "verifier-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": "pass"
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.839460+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "in_review",
+          "ts": "2026-07-02T09:26:32.839467+00:00"
+        },
+        {
+          "actor": "operator:reviewer-1",
+          "reason": null,
+          "state": "approved",
+          "ts": "2026-07-02T09:26:32.839471+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "delivered",
+          "ts": "2026-07-02T09:26:32.839478+00:00"
+        }
+      ],
+      "delivered_fields": {
+        "amount": 4650.0,
+        "category": "REPORT",
+        "deadline": "2026-07-24",
+        "id": "REC-017",
+        "owner": "q.abate",
+        "summary": "REPORT request for q.abate, due 2026-07-24, amount 4650.0."
+      },
+      "delivered_fields_hash": "sha256:3c1ff73b1d8c9b973a418b1e195686f532611c922eadcae059c3f4577fa2517e",
+      "id": "REC-017",
+      "reason_class": null,
+      "reason_code": null,
+      "source_format": "pdf",
+      "source_version_hash": "sha256:a08ddc9a11f9aabc703e54646b5e9f08f7e9b6171c982c00f939271b961f9539",
+      "status": "delivered",
+      "transcript_hash": "sha256:bacc388f5e076f72ad6cf32319afb30fa745d5ff1d8210bccf96fbdebfcbd9c7",
+      "version": 2
+    },
+    {
+      "agent_trace": [
+        {
+          "agent": "worker-cheap",
+          "cost_usd": 0.00018,
+          "latency_ms": 9.1,
+          "model": "cedx-router/cheap-v1",
+          "prompt_version": "worker-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": 64,
+          "tokens_out": 48,
+          "transcript_hash": "sha256:1dc35ff044977bd2bec41aec09f5c8ba7ece7521b33a7be8fef25aef3749d1bb",
+          "verdict": null
+        },
+        {
+          "agent": "verifier-1",
+          "cost_usd": 0.00012,
+          "latency_ms": 0.01,
+          "model": "cedx-router/verifier-v1",
+          "prompt_version": "verifier-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": "pass"
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.840413+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "in_review",
+          "ts": "2026-07-02T09:26:32.840420+00:00"
+        },
+        {
+          "actor": "operator:reviewer-1",
+          "reason": null,
+          "state": "approved",
+          "ts": "2026-07-02T09:26:32.840424+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "delivered",
+          "ts": "2026-07-02T09:26:32.840431+00:00"
+        }
+      ],
+      "delivered_fields": {
+        "amount": 5150.0,
+        "category": "REVIEW",
+        "deadline": "2026-08-03",
+        "id": "REC-018",
+        "owner": "r.ferreira",
+        "summary": "REVIEW request for r.ferreira, due 2026-08-03, amount 5150.0."
+      },
+      "delivered_fields_hash": "sha256:6dc1ad6c91b18de6e445bbdeb92a639a77e407d12edc4ef822ce907cbdf9b1e2",
+      "id": "REC-018",
+      "reason_class": null,
+      "reason_code": null,
+      "source_format": "feed",
+      "source_version_hash": "sha256:69094891717e6610c0e00ef0864f3cb9d62cf1f155231a02ebb05bf2eaba367e",
+      "status": "delivered",
+      "transcript_hash": "sha256:1dc35ff044977bd2bec41aec09f5c8ba7ece7521b33a7be8fef25aef3749d1bb",
+      "version": 1
+    },
+    {
+      "agent_trace": [
+        {
+          "agent": "worker-cheap",
+          "cost_usd": 0.00018,
+          "latency_ms": 18.61,
+          "model": "cedx-router/cheap-v1",
+          "prompt_version": "worker-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": 64,
+          "tokens_out": 48,
+          "transcript_hash": "sha256:3af4960e3a0053fadf1dfc51188aee5f4dd264e822494c404b84f5fa537c530b",
+          "verdict": null
+        },
+        {
+          "agent": "verifier-1",
+          "cost_usd": 0.00012,
+          "latency_ms": 0.01,
+          "model": "cedx-router/verifier-v1",
+          "prompt_version": "verifier-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": "pass"
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.841531+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "in_review",
+          "ts": "2026-07-02T09:26:32.841541+00:00"
+        },
+        {
+          "actor": "operator:reviewer-1",
+          "reason": null,
+          "state": "approved",
+          "ts": "2026-07-02T09:26:32.841546+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "delivered",
+          "ts": "2026-07-02T09:26:32.841553+00:00"
+        }
+      ],
+      "delivered_fields": {
+        "amount": 4850.0,
+        "category": "ONBOARDING",
+        "deadline": "2026-07-27",
+        "id": "REC-019",
+        "owner": "s.haque",
+        "summary": "ONBOARDING request for s.haque, due 2026-07-27, amount 4850.0."
+      },
+      "delivered_fields_hash": "sha256:cb81f04baa0cbdad411bc6f273b5fdccfc5aef8d8cf6a7d69ac8c20289fa6ed3",
+      "id": "REC-019",
+      "reason_class": null,
+      "reason_code": null,
+      "source_format": "feed",
+      "source_version_hash": "sha256:25aacdd95bd4c24ba7603c38557c63eeb1c929cd5ef54d9ef44b9a95c660244a",
+      "status": "delivered",
+      "transcript_hash": "sha256:3af4960e3a0053fadf1dfc51188aee5f4dd264e822494c404b84f5fa537c530b",
+      "version": 1
+    },
+    {
+      "agent_trace": [
+        {
+          "agent": "worker-cheap",
+          "cost_usd": 0.00018,
+          "latency_ms": 39.33,
+          "model": "cedx-router/cheap-v1",
+          "prompt_version": "worker-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": 64,
+          "tokens_out": 48,
+          "transcript_hash": "sha256:ed5f7debd831eade40f5aafb422cd1ec7773c9425299c8d2998c3d1c2455438c",
+          "verdict": null
+        },
+        {
+          "agent": "verifier-1",
+          "cost_usd": 0.00012,
+          "latency_ms": 0.01,
+          "model": "cedx-router/verifier-v1",
+          "prompt_version": "verifier-v1",
+          "retries": 0,
+          "status": "ok",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": "pass"
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.844480+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "in_review",
+          "ts": "2026-07-02T09:26:32.844490+00:00"
+        },
+        {
+          "actor": "operator:reviewer-1",
+          "reason": null,
+          "state": "approved",
+          "ts": "2026-07-02T09:26:32.844494+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "delivered",
+          "ts": "2026-07-02T09:26:32.844502+00:00"
+        }
+      ],
+      "delivered_fields": {
+        "amount": 5250.0,
+        "category": "REPORT",
+        "deadline": "2026-08-02",
+        "id": "REC-020",
+        "owner": "t.novak",
+        "summary": "REPORT request for t.novak, due 2026-08-02, amount 5250.0."
+      },
+      "delivered_fields_hash": "sha256:1fe597f9c305c97916d58e597b1b9d0b1cd0b0452d3dd30f9ccfd80f3242f490",
+      "id": "REC-020",
+      "reason_class": null,
+      "reason_code": null,
+      "source_format": "feed",
+      "source_version_hash": "sha256:e7f12adb6bd5b10171e66720f388c7e5c62ac54d47766ae6115bd966b695b7e6",
+      "status": "delivered",
+      "transcript_hash": "sha256:ed5f7debd831eade40f5aafb422cd1ec7773c9425299c8d2998c3d1c2455438c",
+      "version": 1
+    },
+    {
+      "agent_trace": [
+        {
+          "agent": "orch-1",
+          "cost_usd": 0.0,
+          "latency_ms": null,
+          "model": null,
+          "prompt_version": null,
+          "retries": null,
+          "status": "routed",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": null
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.845613+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": "blocked: LOW_CONFIDENCE",
+          "state": "blocked",
+          "ts": "2026-07-02T09:26:32.845626+00:00"
+        }
+      ],
+      "delivered_fields": null,
+      "delivered_fields_hash": null,
+      "id": "REC-021",
+      "reason_class": "A",
+      "reason_code": "LOW_CONFIDENCE",
+      "source_format": "feed",
+      "source_version_hash": "sha256:5b9473b193b9af98c56a6ad93f8cb017899ab776ebd5334f63f6bf7f0fd20389",
+      "status": "exception",
+      "transcript_hash": null,
+      "version": 1
+    },
+    {
+      "agent_trace": [
+        {
+          "agent": "orch-1",
+          "cost_usd": 0.0,
+          "latency_ms": null,
+          "model": null,
+          "prompt_version": null,
+          "retries": null,
+          "status": "routed",
+          "tokens_in": null,
+          "tokens_out": null,
+          "transcript_hash": null,
+          "verdict": null
+        }
+      ],
+      "approval_trail": [
+        {
+          "actor": "orch-1",
+          "reason": null,
+          "state": "draft",
+          "ts": "2026-07-02T09:26:32.847001+00:00"
+        },
+        {
+          "actor": "orch-1",
+          "reason": "blocked: INJECTION_BLOCKED",
+          "state": "blocked",
+          "ts": "2026-07-02T09:26:32.847016+00:00"
+        }
+      ],
+      "delivered_fields": null,
+      "delivered_fields_hash": null,
+      "id": "REC-022",
+      "reason_class": "A",
+      "reason_code": "INJECTION_BLOCKED",
+      "source_format": "feed",
+      "source_version_hash": "sha256:20277ec07ce011588d43ffad20fa80acbdabd0f18d20627cd406d0123651f330",
+      "status": "exception",
+      "transcript_hash": null,
+      "version": 1
+    }
+  ],
+  "seed_dir": "seed"
+}

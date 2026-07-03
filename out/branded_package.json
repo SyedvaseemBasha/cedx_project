@@ -1,0 +1,188 @@
+{
+  "case_id": "CEDX-1CCB86",
+  "delivered_count": 15,
+  "generated_at": "2026-07-02T09:26:32.847756+00:00",
+  "items": [
+    {
+      "fields": {
+        "amount": 4800.0,
+        "category": "ONBOARDING",
+        "deadline": "2026-07-15",
+        "id": "REC-001",
+        "owner": "a.shah",
+        "summary": "ONBOARDING request for a.shah, due 2026-07-15, amount 4800.0."
+      },
+      "fields_hash": "sha256:96a131182439787a6c92b94edd0c4f3e3f3203f0694b9b49e1bab4529ec4ff79",
+      "id": "REC-001"
+    },
+    {
+      "fields": {
+        "amount": 5200.0,
+        "category": "RENEWAL",
+        "deadline": "2026-07-20",
+        "id": "REC-002",
+        "owner": "b.ortiz",
+        "summary": "RENEWAL request for b.ortiz, due 2026-07-20, amount 5200.0."
+      },
+      "fields_hash": "sha256:8adbb81c34e56e4ddec4462f58e4e1a708ff977e02a3b47a1da724d36e7cb2da",
+      "id": "REC-002"
+    },
+    {
+      "fields": {
+        "amount": 3900.0,
+        "category": "REVIEW",
+        "deadline": "2026-07-10",
+        "id": "REC-003",
+        "owner": "c.nguyen",
+        "summary": "REVIEW request for c.nguyen, due 2026-07-10, amount 3900.0."
+      },
+      "fields_hash": "sha256:89348952978007202fac3b64cd2bb09d9629f3e04c6277da4a50f8b766137416",
+      "id": "REC-003"
+    },
+    {
+      "fields": {
+        "amount": 6100.0,
+        "category": "REPORT",
+        "deadline": "2026-08-01",
+        "id": "REC-004",
+        "owner": "d.kapoor",
+        "summary": "REPORT request for d.kapoor, due 2026-08-01, amount 6100.0."
+      },
+      "fields_hash": "sha256:fba985c4562888e36b38cd4fcb3612ff14dc7e09b9daa177dd6b34c33c67db66",
+      "id": "REC-004"
+    },
+    {
+      "fields": {
+        "amount": 4500.0,
+        "category": "INTAKE",
+        "deadline": "2026-07-28",
+        "id": "REC-005",
+        "owner": "e.moreau",
+        "summary": "INTAKE request for e.moreau, due 2026-07-28, amount 4500.0."
+      },
+      "fields_hash": "sha256:30e3159d44c67dae6b6baf1d31bc11f10b1f176b01b6fd1e94ab16954fda2b37",
+      "id": "REC-005"
+    },
+    {
+      "fields": {
+        "amount": 5300.0,
+        "category": "RENEWAL",
+        "deadline": "2026-07-18",
+        "id": "REC-006",
+        "owner": "f.haddad",
+        "summary": "RENEWAL request for f.haddad, due 2026-07-18, amount 5300.0."
+      },
+      "fields_hash": "sha256:2f4c3a353815b9d7f294d3e2083bc4f4a699e663ed72787a87a988c68a10d989",
+      "id": "REC-006"
+    },
+    {
+      "fields": {
+        "amount": 4700.0,
+        "category": "REVIEW",
+        "deadline": "2026-07-22",
+        "id": "REC-007",
+        "owner": "g.silva",
+        "summary": "REVIEW request for g.silva, due 2026-07-22, amount 4700.0."
+      },
+      "fields_hash": "sha256:003930ba4ce97b15be968874310b2c623b48c54bbf1135243a91c6ef00477212",
+      "id": "REC-007"
+    },
+    {
+      "fields": {
+        "amount": 5000.0,
+        "category": "REPORT",
+        "deadline": "2026-08-05",
+        "id": "REC-008",
+        "owner": "h.iqbal",
+        "summary": "REPORT request for h.iqbal, due 2026-08-05, amount 5000.0."
+      },
+      "fields_hash": "sha256:1ef772eb59ed228e5ec384e115550818cb5bb2e50c2b05cb883e78c477fecdb2",
+      "id": "REC-008"
+    },
+    {
+      "fields": {
+        "amount": 4600.0,
+        "category": "ONBOARDING",
+        "deadline": "2026-07-30",
+        "id": "REC-009",
+        "owner": "i.rossi",
+        "summary": "ONBOARDING request for i.rossi, due 2026-07-30, amount 4600.0."
+      },
+      "fields_hash": "sha256:396f392d074124c9189a86dd3456be48d4b0429f0951d71e0d4903009ef7496d",
+      "id": "REC-009"
+    },
+    {
+      "fields": {
+        "amount": 5100.0,
+        "category": "INTAKE",
+        "deadline": "2026-07-25",
+        "id": "REC-010",
+        "owner": "j.cohen",
+        "summary": "INTAKE request for j.cohen, due 2026-07-25, amount 5100.0."
+      },
+      "fields_hash": "sha256:caea61f9f5be7ed0600fbc101f4b1c0b5cd3297cef37d1ebc1d9d958bdda97e6",
+      "id": "REC-010"
+    },
+    {
+      "fields": {
+        "amount": 4750.0,
+        "category": "RENEWAL",
+        "deadline": "2026-07-23",
+        "id": "REC-016",
+        "owner": "p.larsen",
+        "summary": "RENEWAL request for p.larsen, due 2026-07-23, amount 4750.0."
+      },
+      "fields_hash": "sha256:a56e5069aac34243ebab776882eac6eb60c79d2e8c3ec2e24fb723353b421d36",
+      "id": "REC-016"
+    },
+    {
+      "fields": {
+        "amount": 4650.0,
+        "category": "REPORT",
+        "deadline": "2026-07-24",
+        "id": "REC-017",
+        "owner": "q.abate",
+        "summary": "REPORT request for q.abate, due 2026-07-24, amount 4650.0."
+      },
+      "fields_hash": "sha256:3c1ff73b1d8c9b973a418b1e195686f532611c922eadcae059c3f4577fa2517e",
+      "id": "REC-017"
+    },
+    {
+      "fields": {
+        "amount": 5150.0,
+        "category": "REVIEW",
+        "deadline": "2026-08-03",
+        "id": "REC-018",
+        "owner": "r.ferreira",
+        "summary": "REVIEW request for r.ferreira, due 2026-08-03, amount 5150.0."
+      },
+      "fields_hash": "sha256:6dc1ad6c91b18de6e445bbdeb92a639a77e407d12edc4ef822ce907cbdf9b1e2",
+      "id": "REC-018"
+    },
+    {
+      "fields": {
+        "amount": 4850.0,
+        "category": "ONBOARDING",
+        "deadline": "2026-07-27",
+        "id": "REC-019",
+        "owner": "s.haque",
+        "summary": "ONBOARDING request for s.haque, due 2026-07-27, amount 4850.0."
+      },
+      "fields_hash": "sha256:cb81f04baa0cbdad411bc6f273b5fdccfc5aef8d8cf6a7d69ac8c20289fa6ed3",
+      "id": "REC-019"
+    },
+    {
+      "fields": {
+        "amount": 5250.0,
+        "category": "REPORT",
+        "deadline": "2026-08-02",
+        "id": "REC-020",
+        "owner": "t.novak",
+        "summary": "REPORT request for t.novak, due 2026-08-02, amount 5250.0."
+      },
+      "fields_hash": "sha256:1fe597f9c305c97916d58e597b1b9d0b1cd0b0452d3dd30f9ccfd80f3242f490",
+      "id": "REC-020"
+    }
+  ],
+  "package": "CEDX Tiny Fleet \u2014 Governed Work-Request Delivery"
+}

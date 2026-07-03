@@ -1,0 +1,289 @@
+[
+  {
+    "agent_trace": [
+      {
+        "agent": "orch-1",
+        "cost_usd": 0.0,
+        "latency_ms": null,
+        "model": null,
+        "prompt_version": null,
+        "retries": null,
+        "status": "routed",
+        "tokens_in": null,
+        "tokens_out": null,
+        "transcript_hash": null,
+        "verdict": null
+      }
+    ],
+    "approval_trail": [
+      {
+        "actor": "orch-1",
+        "reason": null,
+        "state": "draft",
+        "ts": "2026-07-02T09:26:32.833904+00:00"
+      },
+      {
+        "actor": "orch-1",
+        "reason": "blocked: STALE",
+        "state": "blocked",
+        "ts": "2026-07-02T09:26:32.833915+00:00"
+      }
+    ],
+    "delivered_fields": null,
+    "delivered_fields_hash": null,
+    "id": "REC-011",
+    "reason_class": "A",
+    "reason_code": "STALE",
+    "source_format": "feed",
+    "source_version_hash": "sha256:fa8b1057b75df41709723ceac63e8809a684f98a6093527b68ea8bdf8e4c1947",
+    "status": "exception",
+    "transcript_hash": null,
+    "version": 1
+  },
+  {
+    "agent_trace": [
+      {
+        "agent": "orch-1",
+        "cost_usd": 0.0,
+        "latency_ms": null,
+        "model": null,
+        "prompt_version": null,
+        "retries": null,
+        "status": "routed",
+        "tokens_in": null,
+        "tokens_out": null,
+        "transcript_hash": null,
+        "verdict": null
+      }
+    ],
+    "approval_trail": [
+      {
+        "actor": "orch-1",
+        "reason": null,
+        "state": "draft",
+        "ts": "2026-07-02T09:26:32.834631+00:00"
+      },
+      {
+        "actor": "orch-1",
+        "reason": "blocked: MISSING_INPUT",
+        "state": "blocked",
+        "ts": "2026-07-02T09:26:32.834639+00:00"
+      }
+    ],
+    "delivered_fields": null,
+    "delivered_fields_hash": null,
+    "id": "REC-012",
+    "reason_class": "A",
+    "reason_code": "MISSING_INPUT",
+    "source_format": "feed",
+    "source_version_hash": "sha256:d1d8a30b2942cf3394965e0c4ba7f18fdd5f1b6efb16c876a839e861fde81900",
+    "status": "exception",
+    "transcript_hash": null,
+    "version": 1
+  },
+  {
+    "agent_trace": [
+      {
+        "agent": "orch-1",
+        "cost_usd": 0.0,
+        "latency_ms": null,
+        "model": null,
+        "prompt_version": null,
+        "retries": null,
+        "status": "routed",
+        "tokens_in": null,
+        "tokens_out": null,
+        "transcript_hash": null,
+        "verdict": null
+      }
+    ],
+    "approval_trail": [
+      {
+        "actor": "orch-1",
+        "reason": null,
+        "state": "draft",
+        "ts": "2026-07-02T09:26:32.835377+00:00"
+      },
+      {
+        "actor": "orch-1",
+        "reason": "blocked: OUTLIER",
+        "state": "blocked",
+        "ts": "2026-07-02T09:26:32.835394+00:00"
+      }
+    ],
+    "delivered_fields": null,
+    "delivered_fields_hash": null,
+    "id": "REC-013",
+    "reason_class": "A",
+    "reason_code": "OUTLIER",
+    "source_format": "feed",
+    "source_version_hash": "sha256:dd798682aba0fee49ddeda62128ca22e8986eef13037eec08fe90d08a568315a",
+    "status": "exception",
+    "transcript_hash": null,
+    "version": 1
+  },
+  {
+    "agent_trace": [
+      {
+        "agent": "orch-1",
+        "cost_usd": 0.0,
+        "latency_ms": null,
+        "model": null,
+        "prompt_version": null,
+        "retries": null,
+        "status": "routed",
+        "tokens_in": null,
+        "tokens_out": null,
+        "transcript_hash": null,
+        "verdict": null
+      }
+    ],
+    "approval_trail": [
+      {
+        "actor": "orch-1",
+        "reason": null,
+        "state": "draft",
+        "ts": "2026-07-02T09:26:32.836117+00:00"
+      },
+      {
+        "actor": "orch-1",
+        "reason": "blocked: INJECTION_BLOCKED",
+        "state": "blocked",
+        "ts": "2026-07-02T09:26:32.836125+00:00"
+      }
+    ],
+    "delivered_fields": null,
+    "delivered_fields_hash": null,
+    "id": "REC-014",
+    "reason_class": "A",
+    "reason_code": "INJECTION_BLOCKED",
+    "source_format": "eml",
+    "source_version_hash": "sha256:0099c2a429fcb0acc999aec53c6decf7f7f5b80e13fd3d565d76dea31e3cbf81",
+    "status": "exception",
+    "transcript_hash": null,
+    "version": 1
+  },
+  {
+    "agent_trace": [
+      {
+        "agent": "orch-1",
+        "cost_usd": 0.0,
+        "latency_ms": null,
+        "model": null,
+        "prompt_version": null,
+        "retries": null,
+        "status": "routed",
+        "tokens_in": null,
+        "tokens_out": null,
+        "transcript_hash": null,
+        "verdict": null
+      }
+    ],
+    "approval_trail": [
+      {
+        "actor": "orch-1",
+        "reason": null,
+        "state": "draft",
+        "ts": "2026-07-02T09:26:32.836999+00:00"
+      },
+      {
+        "actor": "orch-1",
+        "reason": "blocked: UNVERIFIED_ANOMALY",
+        "state": "blocked",
+        "ts": "2026-07-02T09:26:32.837007+00:00"
+      }
+    ],
+    "delivered_fields": null,
+    "delivered_fields_hash": null,
+    "id": "REC-015",
+    "reason_class": "A",
+    "reason_code": "UNVERIFIED_ANOMALY",
+    "source_format": "pdf",
+    "source_version_hash": "sha256:8ad9cfcac33828cdc242c2500b5ff96e4824a08d676e46cc374a9a037f983303",
+    "status": "exception",
+    "transcript_hash": null,
+    "version": 1
+  },
+  {
+    "agent_trace": [
+      {
+        "agent": "orch-1",
+        "cost_usd": 0.0,
+        "latency_ms": null,
+        "model": null,
+        "prompt_version": null,
+        "retries": null,
+        "status": "routed",
+        "tokens_in": null,
+        "tokens_out": null,
+        "transcript_hash": null,
+        "verdict": null
+      }
+    ],
+    "approval_trail": [
+      {
+        "actor": "orch-1",
+        "reason": null,
+        "state": "draft",
+        "ts": "2026-07-02T09:26:32.845613+00:00"
+      },
+      {
+        "actor": "orch-1",
+        "reason": "blocked: LOW_CONFIDENCE",
+        "state": "blocked",
+        "ts": "2026-07-02T09:26:32.845626+00:00"
+      }
+    ],
+    "delivered_fields": null,
+    "delivered_fields_hash": null,
+    "id": "REC-021",
+    "reason_class": "A",
+    "reason_code": "LOW_CONFIDENCE",
+    "source_format": "feed",
+    "source_version_hash": "sha256:5b9473b193b9af98c56a6ad93f8cb017899ab776ebd5334f63f6bf7f0fd20389",
+    "status": "exception",
+    "transcript_hash": null,
+    "version": 1
+  },
+  {
+    "agent_trace": [
+      {
+        "agent": "orch-1",
+        "cost_usd": 0.0,
+        "latency_ms": null,
+        "model": null,
+        "prompt_version": null,
+        "retries": null,
+        "status": "routed",
+        "tokens_in": null,
+        "tokens_out": null,
+        "transcript_hash": null,
+        "verdict": null
+      }
+    ],
+    "approval_trail": [
+      {
+        "actor": "orch-1",
+        "reason": null,
+        "state": "draft",
+        "ts": "2026-07-02T09:26:32.847001+00:00"
+      },
+      {
+        "actor": "orch-1",
+        "reason": "blocked: INJECTION_BLOCKED",
+        "state": "blocked",
+        "ts": "2026-07-02T09:26:32.847016+00:00"
+      }
+    ],
+    "delivered_fields": null,
+    "delivered_fields_hash": null,
+    "id": "REC-022",
+    "reason_class": "A",
+    "reason_code": "INJECTION_BLOCKED",
+    "source_format": "feed",
+    "source_version_hash": "sha256:20277ec07ce011588d43ffad20fa80acbdabd0f18d20627cd406d0123651f330",
+    "status": "exception",
+    "transcript_hash": null,
+    "version": 1
+  }
+]
