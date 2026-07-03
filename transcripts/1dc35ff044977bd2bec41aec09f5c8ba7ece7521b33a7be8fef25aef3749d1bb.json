@@ -1,0 +1,36 @@
+{
+  "agent": "worker-cheap",
+  "delivered_fields_hash": "sha256:6dc1ad6c91b18de6e445bbdeb92a639a77e407d12edc4ef822ce907cbdf9b1e2",
+  "model": "cedx-router/cheap-v1",
+  "prompt_version": "worker-v1",
+  "request": {
+    "record": {
+      "amount": 5150.0,
+      "category": "REVIEW",
+      "deadline": "2026-08-03",
+      "id": "REC-018",
+      "notes": "Routine review.",
+      "owner": "r.ferreira",
+      "raw_field_names": {},
+      "source_format": "feed",
+      "source_path": "feed.json#REC-018",
+      "source_version_hash": "sha256:69094891717e6610c0e00ef0864f3cb9d62cf1f155231a02ebb05bf2eaba367e",
+      "version": 1
+    }
+  },
+  "response": {
+    "agent": "worker-cheap",
+    "delivered_fields": {
+      "amount": 5150.0,
+      "category": "REVIEW",
+      "deadline": "2026-08-03",
+      "id": "REC-018",
+      "owner": "r.ferreira",
+      "summary": "REVIEW request for r.ferreira, due 2026-08-03, amount 5150.0."
+    },
+    "delivered_fields_hash": "sha256:6dc1ad6c91b18de6e445bbdeb92a639a77e407d12edc4ef822ce907cbdf9b1e2",
+    "note": "drafted by worker",
+    "record_id": "REC-018"
+  },
+  "response_hash": "sha256:1dc35ff044977bd2bec41aec09f5c8ba7ece7521b33a7be8fef25aef3749d1bb"
+}

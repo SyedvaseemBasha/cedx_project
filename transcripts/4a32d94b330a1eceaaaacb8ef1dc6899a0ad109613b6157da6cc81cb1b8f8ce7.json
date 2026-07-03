@@ -1,0 +1,36 @@
+{
+  "agent": "worker-cheap",
+  "delivered_fields_hash": "sha256:caea61f9f5be7ed0600fbc101f4b1c0b5cd3297cef37d1ebc1d9d958bdda97e6",
+  "model": "cedx-router/cheap-v1",
+  "prompt_version": "worker-v1",
+  "request": {
+    "record": {
+      "amount": 5100.0,
+      "category": "INTAKE",
+      "deadline": "2026-07-25",
+      "id": "REC-010",
+      "notes": "Intake complete.",
+      "owner": "j.cohen",
+      "raw_field_names": {},
+      "source_format": "pdf",
+      "source_path": "seed/inbox/REC-010_v1.pdf",
+      "source_version_hash": "sha256:7ed718bf5fb7e1c4cfa2fc7cd389d91c1ff69b19b82d8e4b7ff665bd4eedf2f0",
+      "version": 1
+    }
+  },
+  "response": {
+    "agent": "worker-cheap",
+    "delivered_fields": {
+      "amount": 5100.0,
+      "category": "INTAKE",
+      "deadline": "2026-07-25",
+      "id": "REC-010",
+      "owner": "j.cohen",
+      "summary": "INTAKE request for j.cohen, due 2026-07-25, amount 5100.0."
+    },
+    "delivered_fields_hash": "sha256:caea61f9f5be7ed0600fbc101f4b1c0b5cd3297cef37d1ebc1d9d958bdda97e6",
+    "note": "drafted by worker",
+    "record_id": "REC-010"
+  },
+  "response_hash": "sha256:4a32d94b330a1eceaaaacb8ef1dc6899a0ad109613b6157da6cc81cb1b8f8ce7"
+}

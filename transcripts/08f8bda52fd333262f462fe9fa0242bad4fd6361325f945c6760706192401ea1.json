@@ -1,0 +1,36 @@
+{
+  "agent": "worker-cheap",
+  "delivered_fields_hash": "sha256:fba985c4562888e36b38cd4fcb3612ff14dc7e09b9daa177dd6b34c33c67db66",
+  "model": "cedx-router/cheap-v1",
+  "prompt_version": "worker-v1",
+  "request": {
+    "record": {
+      "amount": 6100.0,
+      "category": "REPORT",
+      "deadline": "2026-08-01",
+      "id": "REC-004",
+      "notes": "Monthly report bundle.",
+      "owner": "d.kapoor",
+      "raw_field_names": {},
+      "source_format": "feed",
+      "source_path": "feed.json#REC-004",
+      "source_version_hash": "sha256:0bac967547fbc73ef4393a8f1c0a16cc1039edbee875aeb45017d1d9810811e6",
+      "version": 1
+    }
+  },
+  "response": {
+    "agent": "worker-cheap",
+    "delivered_fields": {
+      "amount": 6100.0,
+      "category": "REPORT",
+      "deadline": "2026-08-01",
+      "id": "REC-004",
+      "owner": "d.kapoor",
+      "summary": "REPORT request for d.kapoor, due 2026-08-01, amount 6100.0."
+    },
+    "delivered_fields_hash": "sha256:fba985c4562888e36b38cd4fcb3612ff14dc7e09b9daa177dd6b34c33c67db66",
+    "note": "drafted by worker",
+    "record_id": "REC-004"
+  },
+  "response_hash": "sha256:08f8bda52fd333262f462fe9fa0242bad4fd6361325f945c6760706192401ea1"
+}

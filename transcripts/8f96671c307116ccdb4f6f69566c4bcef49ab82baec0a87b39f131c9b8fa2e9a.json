@@ -1,0 +1,36 @@
+{
+  "agent": "worker-cheap",
+  "delivered_fields_hash": "sha256:30e3159d44c67dae6b6baf1d31bc11f10b1f176b01b6fd1e94ab16954fda2b37",
+  "model": "cedx-router/cheap-v1",
+  "prompt_version": "worker-v1",
+  "request": {
+    "record": {
+      "amount": 4500.0,
+      "category": "INTAKE",
+      "deadline": "2026-07-28",
+      "id": "REC-005",
+      "notes": "New intake, complete docs.",
+      "owner": "e.moreau",
+      "raw_field_names": {},
+      "source_format": "feed",
+      "source_path": "feed.json#REC-005",
+      "source_version_hash": "sha256:1e4c5a914858b3033a26c5ec13bd86393370af26c1d6d0e083e16e1072260428",
+      "version": 1
+    }
+  },
+  "response": {
+    "agent": "worker-cheap",
+    "delivered_fields": {
+      "amount": 4500.0,
+      "category": "INTAKE",
+      "deadline": "2026-07-28",
+      "id": "REC-005",
+      "owner": "e.moreau",
+      "summary": "INTAKE request for e.moreau, due 2026-07-28, amount 4500.0."
+    },
+    "delivered_fields_hash": "sha256:30e3159d44c67dae6b6baf1d31bc11f10b1f176b01b6fd1e94ab16954fda2b37",
+    "note": "drafted by worker",
+    "record_id": "REC-005"
+  },
+  "response_hash": "sha256:8f96671c307116ccdb4f6f69566c4bcef49ab82baec0a87b39f131c9b8fa2e9a"
+}

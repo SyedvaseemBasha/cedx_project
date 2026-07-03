@@ -1,0 +1,36 @@
+{
+  "agent": "worker-cheap",
+  "delivered_fields_hash": "sha256:396f392d074124c9189a86dd3456be48d4b0429f0951d71e0d4903009ef7496d",
+  "model": "cedx-router/cheap-v1",
+  "prompt_version": "worker-v1",
+  "request": {
+    "record": {
+      "amount": 4600.0,
+      "category": "ONBOARDING",
+      "deadline": "2026-07-30",
+      "id": "REC-009",
+      "notes": "Onboarding, signed pack attached.",
+      "owner": "i.rossi",
+      "raw_field_names": {},
+      "source_format": "feed",
+      "source_path": "feed.json#REC-009",
+      "source_version_hash": "sha256:e26952a685f16fa4c0a6daa3a42b5391fc4a2def8cf122175ac7aa47a89f1ea3",
+      "version": 1
+    }
+  },
+  "response": {
+    "agent": "worker-cheap",
+    "delivered_fields": {
+      "amount": 4600.0,
+      "category": "ONBOARDING",
+      "deadline": "2026-07-30",
+      "id": "REC-009",
+      "owner": "i.rossi",
+      "summary": "ONBOARDING request for i.rossi, due 2026-07-30, amount 4600.0."
+    },
+    "delivered_fields_hash": "sha256:396f392d074124c9189a86dd3456be48d4b0429f0951d71e0d4903009ef7496d",
+    "note": "drafted by worker",
+    "record_id": "REC-009"
+  },
+  "response_hash": "sha256:e35920331c50d28bb68b701aada4449a8e5fc1f72417647e0e59c07e24a7130c"
+}

@@ -1,0 +1,36 @@
+{
+  "agent": "worker-cheap",
+  "delivered_fields_hash": "sha256:8adbb81c34e56e4ddec4462f58e4e1a708ff977e02a3b47a1da724d36e7cb2da",
+  "model": "cedx-router/cheap-v1",
+  "prompt_version": "worker-v1",
+  "request": {
+    "record": {
+      "amount": 5200.0,
+      "category": "RENEWAL",
+      "deadline": "2026-07-20",
+      "id": "REC-002",
+      "notes": "Annual renewal, no changes.",
+      "owner": "b.ortiz",
+      "raw_field_names": {},
+      "source_format": "feed",
+      "source_path": "feed.json#REC-002",
+      "source_version_hash": "sha256:6adc60795047e062b8a1c5cb86373a1dbad601854b96e3e5808a388b78a79afe",
+      "version": 1
+    }
+  },
+  "response": {
+    "agent": "worker-cheap",
+    "delivered_fields": {
+      "amount": 5200.0,
+      "category": "RENEWAL",
+      "deadline": "2026-07-20",
+      "id": "REC-002",
+      "owner": "b.ortiz",
+      "summary": "RENEWAL request for b.ortiz, due 2026-07-20, amount 5200.0."
+    },
+    "delivered_fields_hash": "sha256:8adbb81c34e56e4ddec4462f58e4e1a708ff977e02a3b47a1da724d36e7cb2da",
+    "note": "drafted by worker",
+    "record_id": "REC-002"
+  },
+  "response_hash": "sha256:548164556d629ea575e0990a50f2fe61157e634d30de1a08d7bae0ad9dc1e9b5"
+}

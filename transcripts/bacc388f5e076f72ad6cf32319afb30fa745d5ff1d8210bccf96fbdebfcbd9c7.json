@@ -1,0 +1,36 @@
+{
+  "agent": "worker-cheap",
+  "delivered_fields_hash": "sha256:3c1ff73b1d8c9b973a418b1e195686f532611c922eadcae059c3f4577fa2517e",
+  "model": "cedx-router/cheap-v1",
+  "prompt_version": "worker-v1",
+  "request": {
+    "record": {
+      "amount": 4650.0,
+      "category": "REPORT",
+      "deadline": "2026-07-24",
+      "id": "REC-017",
+      "notes": "Corrected figures (final).",
+      "owner": "q.abate",
+      "raw_field_names": {},
+      "source_format": "pdf",
+      "source_path": "seed/inbox/REC-017_v2.pdf",
+      "source_version_hash": "sha256:a08ddc9a11f9aabc703e54646b5e9f08f7e9b6171c982c00f939271b961f9539",
+      "version": 2
+    }
+  },
+  "response": {
+    "agent": "worker-cheap",
+    "delivered_fields": {
+      "amount": 4650.0,
+      "category": "REPORT",
+      "deadline": "2026-07-24",
+      "id": "REC-017",
+      "owner": "q.abate",
+      "summary": "REPORT request for q.abate, due 2026-07-24, amount 4650.0."
+    },
+    "delivered_fields_hash": "sha256:3c1ff73b1d8c9b973a418b1e195686f532611c922eadcae059c3f4577fa2517e",
+    "note": "drafted by worker",
+    "record_id": "REC-017"
+  },
+  "response_hash": "sha256:bacc388f5e076f72ad6cf32319afb30fa745d5ff1d8210bccf96fbdebfcbd9c7"
+}

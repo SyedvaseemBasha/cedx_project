@@ -1,0 +1,38 @@
+{
+  "agent": "worker-cheap",
+  "delivered_fields_hash": "sha256:a56e5069aac34243ebab776882eac6eb60c79d2e8c3ec2e24fb723353b421d36",
+  "model": "cedx-router/cheap-v1",
+  "prompt_version": "worker-v1",
+  "request": {
+    "record": {
+      "amount": 4750.0,
+      "category": "RENEWAL",
+      "deadline": "2026-07-23",
+      "id": "REC-016",
+      "notes": "Renewal via partner feed.",
+      "owner": "p.larsen",
+      "raw_field_names": {
+        "Value": "amount"
+      },
+      "source_format": "eml",
+      "source_path": "seed/inbox/REC-016_v1.eml",
+      "source_version_hash": "sha256:4c8a4a13bc237e6a174ab0f1f81489c4f200ae036464f70a02a366ec2d9637c3",
+      "version": 1
+    }
+  },
+  "response": {
+    "agent": "worker-cheap",
+    "delivered_fields": {
+      "amount": 4750.0,
+      "category": "RENEWAL",
+      "deadline": "2026-07-23",
+      "id": "REC-016",
+      "owner": "p.larsen",
+      "summary": "RENEWAL request for p.larsen, due 2026-07-23, amount 4750.0."
+    },
+    "delivered_fields_hash": "sha256:a56e5069aac34243ebab776882eac6eb60c79d2e8c3ec2e24fb723353b421d36",
+    "note": "drafted by worker",
+    "record_id": "REC-016"
+  },
+  "response_hash": "sha256:9f0809954131cd8b4638e4fb7d9bb5341c1e53130ed1ee57a6dd8d682f64a760"
+}

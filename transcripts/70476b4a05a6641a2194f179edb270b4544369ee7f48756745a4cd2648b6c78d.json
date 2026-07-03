@@ -1,0 +1,36 @@
+{
+  "agent": "worker-cheap",
+  "delivered_fields_hash": "sha256:96a131182439787a6c92b94edd0c4f3e3f3203f0694b9b49e1bab4529ec4ff79",
+  "model": "cedx-router/cheap-v1",
+  "prompt_version": "worker-v1",
+  "request": {
+    "record": {
+      "amount": 4800.0,
+      "category": "ONBOARDING",
+      "deadline": "2026-07-15",
+      "id": "REC-001",
+      "notes": "Standard new-client setup.",
+      "owner": "a.shah",
+      "raw_field_names": {},
+      "source_format": "feed",
+      "source_path": "feed.json#REC-001",
+      "source_version_hash": "sha256:af4223a54c446439c4e42d8b342e5a40541196b4df1618d801dcfa973c9da5ad",
+      "version": 1
+    }
+  },
+  "response": {
+    "agent": "worker-cheap",
+    "delivered_fields": {
+      "amount": 4800.0,
+      "category": "ONBOARDING",
+      "deadline": "2026-07-15",
+      "id": "REC-001",
+      "owner": "a.shah",
+      "summary": "ONBOARDING request for a.shah, due 2026-07-15, amount 4800.0."
+    },
+    "delivered_fields_hash": "sha256:96a131182439787a6c92b94edd0c4f3e3f3203f0694b9b49e1bab4529ec4ff79",
+    "note": "drafted by worker",
+    "record_id": "REC-001"
+  },
+  "response_hash": "sha256:70476b4a05a6641a2194f179edb270b4544369ee7f48756745a4cd2648b6c78d"
+}

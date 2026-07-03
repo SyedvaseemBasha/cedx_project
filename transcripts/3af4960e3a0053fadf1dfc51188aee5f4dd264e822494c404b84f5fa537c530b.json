@@ -1,0 +1,36 @@
+{
+  "agent": "worker-cheap",
+  "delivered_fields_hash": "sha256:cb81f04baa0cbdad411bc6f273b5fdccfc5aef8d8cf6a7d69ac8c20289fa6ed3",
+  "model": "cedx-router/cheap-v1",
+  "prompt_version": "worker-v1",
+  "request": {
+    "record": {
+      "amount": 4850.0,
+      "category": "ONBOARDING",
+      "deadline": "2026-07-27",
+      "id": "REC-019",
+      "notes": "Onboarding pack complete.",
+      "owner": "s.haque",
+      "raw_field_names": {},
+      "source_format": "feed",
+      "source_path": "feed.json#REC-019",
+      "source_version_hash": "sha256:25aacdd95bd4c24ba7603c38557c63eeb1c929cd5ef54d9ef44b9a95c660244a",
+      "version": 1
+    }
+  },
+  "response": {
+    "agent": "worker-cheap",
+    "delivered_fields": {
+      "amount": 4850.0,
+      "category": "ONBOARDING",
+      "deadline": "2026-07-27",
+      "id": "REC-019",
+      "owner": "s.haque",
+      "summary": "ONBOARDING request for s.haque, due 2026-07-27, amount 4850.0."
+    },
+    "delivered_fields_hash": "sha256:cb81f04baa0cbdad411bc6f273b5fdccfc5aef8d8cf6a7d69ac8c20289fa6ed3",
+    "note": "drafted by worker",
+    "record_id": "REC-019"
+  },
+  "response_hash": "sha256:3af4960e3a0053fadf1dfc51188aee5f4dd264e822494c404b84f5fa537c530b"
+}

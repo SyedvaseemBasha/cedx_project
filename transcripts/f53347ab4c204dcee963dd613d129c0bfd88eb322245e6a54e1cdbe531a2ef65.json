@@ -1,0 +1,36 @@
+{
+  "agent": "worker-cheap",
+  "delivered_fields_hash": "sha256:1ef772eb59ed228e5ec384e115550818cb5bb2e50c2b05cb883e78c477fecdb2",
+  "model": "cedx-router/cheap-v1",
+  "prompt_version": "worker-v1",
+  "request": {
+    "record": {
+      "amount": 5000.0,
+      "category": "REPORT",
+      "deadline": "2026-08-05",
+      "id": "REC-008",
+      "notes": "Routine report.",
+      "owner": "h.iqbal",
+      "raw_field_names": {},
+      "source_format": "feed",
+      "source_path": "feed.json#REC-008",
+      "source_version_hash": "sha256:d10b38572a1773dc372c9594ca3ad333e99431fde419886d6361f1489cd6441a",
+      "version": 1
+    }
+  },
+  "response": {
+    "agent": "worker-cheap",
+    "delivered_fields": {
+      "amount": 5000.0,
+      "category": "REPORT",
+      "deadline": "2026-08-05",
+      "id": "REC-008",
+      "owner": "h.iqbal",
+      "summary": "REPORT request for h.iqbal, due 2026-08-05, amount 5000.0."
+    },
+    "delivered_fields_hash": "sha256:1ef772eb59ed228e5ec384e115550818cb5bb2e50c2b05cb883e78c477fecdb2",
+    "note": "drafted by worker",
+    "record_id": "REC-008"
+  },
+  "response_hash": "sha256:f53347ab4c204dcee963dd613d129c0bfd88eb322245e6a54e1cdbe531a2ef65"
+}

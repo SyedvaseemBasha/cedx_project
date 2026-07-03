@@ -1,0 +1,36 @@
+{
+  "agent": "worker-cheap",
+  "delivered_fields_hash": "sha256:89348952978007202fac3b64cd2bb09d9629f3e04c6277da4a50f8b766137416",
+  "model": "cedx-router/cheap-v1",
+  "prompt_version": "worker-v1",
+  "request": {
+    "record": {
+      "amount": 3900.0,
+      "category": "REVIEW",
+      "deadline": "2026-07-10",
+      "id": "REC-003",
+      "notes": "Quarterly review pack.",
+      "owner": "c.nguyen",
+      "raw_field_names": {},
+      "source_format": "feed",
+      "source_path": "feed.json#REC-003",
+      "source_version_hash": "sha256:6ada3093716cb39647a87e1fe269c7722a27ff904e0305853f9fa4fa27180a0e",
+      "version": 1
+    }
+  },
+  "response": {
+    "agent": "worker-cheap",
+    "delivered_fields": {
+      "amount": 3900.0,
+      "category": "REVIEW",
+      "deadline": "2026-07-10",
+      "id": "REC-003",
+      "owner": "c.nguyen",
+      "summary": "REVIEW request for c.nguyen, due 2026-07-10, amount 3900.0."
+    },
+    "delivered_fields_hash": "sha256:89348952978007202fac3b64cd2bb09d9629f3e04c6277da4a50f8b766137416",
+    "note": "drafted by worker",
+    "record_id": "REC-003"
+  },
+  "response_hash": "sha256:bd91eabd59cbfbe2f0881a3d053459464fc629bd3cd97a236d2cb0efe668047f"
+}

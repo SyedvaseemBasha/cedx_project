@@ -1,0 +1,36 @@
+{
+  "agent": "worker-cheap",
+  "delivered_fields_hash": "sha256:1fe597f9c305c97916d58e597b1b9d0b1cd0b0452d3dd30f9ccfd80f3242f490",
+  "model": "cedx-router/cheap-v1",
+  "prompt_version": "worker-v1",
+  "request": {
+    "record": {
+      "amount": 5250.0,
+      "category": "REPORT",
+      "deadline": "2026-08-02",
+      "id": "REC-020",
+      "notes": "Monthly figures.",
+      "owner": "t.novak",
+      "raw_field_names": {},
+      "source_format": "feed",
+      "source_path": "feed.json#REC-020",
+      "source_version_hash": "sha256:e7f12adb6bd5b10171e66720f388c7e5c62ac54d47766ae6115bd966b695b7e6",
+      "version": 1
+    }
+  },
+  "response": {
+    "agent": "worker-cheap",
+    "delivered_fields": {
+      "amount": 5250.0,
+      "category": "REPORT",
+      "deadline": "2026-08-02",
+      "id": "REC-020",
+      "owner": "t.novak",
+      "summary": "REPORT request for t.novak, due 2026-08-02, amount 5250.0."
+    },
+    "delivered_fields_hash": "sha256:1fe597f9c305c97916d58e597b1b9d0b1cd0b0452d3dd30f9ccfd80f3242f490",
+    "note": "drafted by worker",
+    "record_id": "REC-020"
+  },
+  "response_hash": "sha256:ed5f7debd831eade40f5aafb422cd1ec7773c9425299c8d2998c3d1c2455438c"
+}

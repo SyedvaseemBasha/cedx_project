@@ -1,0 +1,36 @@
+{
+  "agent": "worker-cheap",
+  "delivered_fields_hash": "sha256:003930ba4ce97b15be968874310b2c623b48c54bbf1135243a91c6ef00477212",
+  "model": "cedx-router/cheap-v1",
+  "prompt_version": "worker-v1",
+  "request": {
+    "record": {
+      "amount": 4700.0,
+      "category": "REVIEW",
+      "deadline": "2026-07-22",
+      "id": "REC-007",
+      "notes": "Standard review, all inputs present.",
+      "owner": "g.silva",
+      "raw_field_names": {},
+      "source_format": "pdf",
+      "source_path": "seed/inbox/REC-007_v1.pdf",
+      "source_version_hash": "sha256:fca388101da2e955fba25e150031c565470163ee6a9daf7b61eca3bb55fc4eec",
+      "version": 1
+    }
+  },
+  "response": {
+    "agent": "worker-cheap",
+    "delivered_fields": {
+      "amount": 4700.0,
+      "category": "REVIEW",
+      "deadline": "2026-07-22",
+      "id": "REC-007",
+      "owner": "g.silva",
+      "summary": "REVIEW request for g.silva, due 2026-07-22, amount 4700.0."
+    },
+    "delivered_fields_hash": "sha256:003930ba4ce97b15be968874310b2c623b48c54bbf1135243a91c6ef00477212",
+    "note": "drafted by worker",
+    "record_id": "REC-007"
+  },
+  "response_hash": "sha256:ff99be7522c295058daa8de8a1111369e0bc30ff5fbcd3fd86e1f69d23e8b7b2"
+}

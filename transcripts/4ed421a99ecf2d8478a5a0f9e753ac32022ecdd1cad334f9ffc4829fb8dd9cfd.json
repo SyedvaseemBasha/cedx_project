@@ -1,0 +1,36 @@
+{
+  "agent": "worker-cheap",
+  "delivered_fields_hash": "sha256:2f4c3a353815b9d7f294d3e2083bc4f4a699e663ed72787a87a988c68a10d989",
+  "model": "cedx-router/cheap-v1",
+  "prompt_version": "worker-v1",
+  "request": {
+    "record": {
+      "amount": 5300.0,
+      "category": "RENEWAL",
+      "deadline": "2026-07-18",
+      "id": "REC-006",
+      "notes": "Renewal with minor scope bump.",
+      "owner": "f.haddad",
+      "raw_field_names": {},
+      "source_format": "eml",
+      "source_path": "seed/inbox/REC-006_v1.eml",
+      "source_version_hash": "sha256:546cf7b76e36228f145171a06920a008c822eff337912da2d65116a6ba487bc6",
+      "version": 1
+    }
+  },
+  "response": {
+    "agent": "worker-cheap",
+    "delivered_fields": {
+      "amount": 5300.0,
+      "category": "RENEWAL",
+      "deadline": "2026-07-18",
+      "id": "REC-006",
+      "owner": "f.haddad",
+      "summary": "RENEWAL request for f.haddad, due 2026-07-18, amount 5300.0."
+    },
+    "delivered_fields_hash": "sha256:2f4c3a353815b9d7f294d3e2083bc4f4a699e663ed72787a87a988c68a10d989",
+    "note": "drafted by worker",
+    "record_id": "REC-006"
+  },
+  "response_hash": "sha256:4ed421a99ecf2d8478a5a0f9e753ac32022ecdd1cad334f9ffc4829fb8dd9cfd"
+}
