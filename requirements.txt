@@ -1,0 +1,4 @@
+# Pipeline + grading-gate dependencies.
+jsonschema>=4.0
+pypdf>=4.0
+pydantic>=2.0
